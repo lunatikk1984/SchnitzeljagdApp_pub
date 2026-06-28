@@ -1,0 +1,50 @@
+Datenschutzerklärung – Treasure Hunt / Schnitzeljagd
+Anbieter: base74labs
+Stand: 28.06.2026 
+Diese App ("Treasure Hunt" / "Schnitzeljagd") wurde so gestaltet, dass sie
+keine personenbezogenen Daten ihrer Nutzer erhebt, speichert oder überträgt.
+1. Datenerhebung
+Die App sammelt keine personenbezogenen Daten. Alle von dir erstellten Inhalte
+(Schnitzeljagden, Stationen, Rätsel) werden ausschließlich lokal auf deinem
+Gerät gespeichert. Es gibt kein Nutzerkonto, keine Anmeldung und keine
+Übertragung deiner Inhalte an uns oder Dritte.
+2. Internet & Berechtigungen
+Die App benötigt für ihre Kernfunktionen keine Internetverbindung. Die
+Netzwerkberechtigung wird nur für den optionalen In-App-Kauf verwendet.
+3. Käufe
+Der optionale Kauf der "Plus"-Version wird über Google Play abgewickelt. Die
+Zahlung und die damit verbundenen Daten werden ausschließlich von Google
+verarbeitet; wir erhalten keine Zahlungs- oder Identitätsdaten. Es gilt die
+Datenschutzerklärung von Google.
+4. Werbung & Analyse
+Die App enthält keine Werbung und keine Analyse- oder Tracking-Dienste.
+5. Kinder
+Die App richtet sich an Eltern zur Vorbereitung von Kinder-Schnitzeljagden und
+erhebt keinerlei Daten.
+6. Kontakt
+Bei Fragen zum Datenschutz:  base74labs@outlook.com
+
+
+Privacy Policy – Treasure Hunt
+Provider: base74labs
+Last updated: 28.06.2026
+This app ("Treasure Hunt") is designed so that it does not collect, store, or
+transmit any personal data of its users.
+1. Data collection
+The app collects no personal data. All content you create (treasure hunts,
+stations, riddles) is stored only locally on your device. There is no user
+account, no sign-in, and no transmission of your content to us or third parties.
+2. Internet & permissions
+The app needs no internet connection for its core features. The network
+permission is used only for the optional in-app purchase.
+3. Purchases
+The optional "Plus" purchase is handled by Google Play. Payment and related data
+are processed solely by Google; we receive no payment or identity data. Google's
+privacy policy applies.
+4. Ads & analytics
+The app contains no ads and no analytics or tracking services.
+5. Children
+The app is intended for parents preparing children's treasure hunts and collects
+no data whatsoever.
+6. Contact
+Privacy questions: base74labs@outlook.com
